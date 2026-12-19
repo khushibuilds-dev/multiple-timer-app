@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multiple Timers App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://googleapis.com" rel="stylesheet" />
+</head>
+<body>
+  <main class="app-container">
+    <header>
+      <h1>Multiple Timers App</h1>
+    </header>
+
+    <section class="timer-input-section" aria-label="Set a new timer">
+      <span class="input-label">Set Time :</span>
+      <div class="time-inputs">
+        <input type="number" id="hours" placeholder="hh" min="0" max="99" aria-label="Hours" />
+        <span>:</span>
+        <input type="number" id="minutes" placeholder="mm" min="0" max="59" aria-label="Minutes" />
+        <span>:</span>
+        <input type="number" id="seconds" placeholder="ss" min="0" max="59" aria-label="Seconds" />
+      </div>
+      <button id="start-timer-btn" type="button">Set</button>
+    </section>
+
+    <section class="active-timers-section">
+      <div class="section-badge">Current Timers</div>
+      <p id="empty-state-msg">You have no timers currently!</p>
+      <div id="timers-list" class="timers-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
